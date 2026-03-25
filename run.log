@@ -1,0 +1,16 @@
+2026-03-25 14:28:33,568 - INFO - Job started
+2026-03-25 14:28:33,582 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 14:28:33,583 - ERROR - Input file not found
+2026-03-25 14:33:06,496 - INFO - Job started
+2026-03-25 14:33:06,499 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 14:33:06,539 - ERROR - Missing 'close' column
+2026-03-25 14:52:56,011 - INFO - Job started
+2026-03-25 14:52:56,012 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 14:52:56,042 - ERROR - Missing 'close' column
+2026-03-25 17:49:31,015 - INFO - Job started
+2026-03-25 17:49:31,030 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 17:49:31,072 - ERROR - Missing 'close' column
+2026-03-25 17:53:54,580 - INFO - Job started
+2026-03-25 17:53:54,581 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 17:53:54,656 - INFO - Rows loaded: 10000
+2026-03-25 17:53:54,679 - INFO - Metrics: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 99, 'seed': 42, 'status': 'success'}
